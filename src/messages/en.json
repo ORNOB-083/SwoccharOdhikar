@@ -1,0 +1,38 @@
+{
+  "common": {
+    "siteName": "SwoccharOdhikar",
+    "tagline": "Know Your Rights. Protect Your Identity. Own Your Digital Space.",
+    "skipToContent": "Skip to main content",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu",
+    "loading": "Loading…"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "laws": "Cyber Laws",
+    "safety": "Stay Safe",
+    "learn": "Learn",
+    "help": "Get Help",
+    "languageLabel": "Language",
+    "themeLabel": "Toggle theme",
+    "switchToDark": "Switch to dark mode",
+    "switchToLight": "Switch to light mode"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or may have been moved.",
+    "cta": "Back to Home"
+  },
+  "meta": {
+    "title": "SwoccharOdhikar | Women's Digital Rights & Cyber Safety Bangladesh",
+    "description": "Learn about women's digital rights, Bangladesh cyber laws, online safety, cyberbullying prevention, and emergency support through SwoccharOdhikar."
+  },
+  "home": {
+    "heroHeading": "Your Digital Life. Your Rights. Your Safety.",
+    "heroDescription": "The digital world should be a safe space for everyone. Learn about your rights, understand Bangladesh's cyber laws, protect your privacy, and discover where to seek help when facing online harassment.",
+    "primaryCta": "Explore Your Rights",
+    "secondaryCta": "Get Help Now"
+  }
+}
