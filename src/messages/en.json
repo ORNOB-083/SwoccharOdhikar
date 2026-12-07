@@ -18,7 +18,8 @@
     "languageLabel": "Language",
     "themeLabel": "Toggle theme",
     "switchToDark": "Switch to dark mode",
-    "switchToLight": "Switch to light mode"
+    "switchToLight": "Switch to light mode",
+    "search": "Search"
   },
   "notFound": {
     "title": "Page not found",
@@ -33,6 +34,50 @@
     "heroHeading": "Your Digital Life. Your Rights. Your Safety.",
     "heroDescription": "The digital world should be a safe space for everyone. Learn about your rights, understand Bangladesh's cyber laws, protect your privacy, and discover where to seek help when facing online harassment.",
     "primaryCta": "Explore Your Rights",
-    "secondaryCta": "Get Help Now"
+    "secondaryCta": "Get Help Now",
+    "badge": "Available in বাংলা & English",
+    "features": {
+      "laws": {
+        "title": "Know Your Cyber Laws",
+        "description": "Understand Bangladesh's Cyber Security Act and what it means for you."
+      },
+      "rights": {
+        "title": "Understand Your Rights",
+        "description": "Constitutional protections and digital rights explained in simple language."
+      },
+      "safety": {
+        "title": "Stay Safe Online",
+        "description": "Practical guidelines to protect your accounts, images, and privacy."
+      },
+      "consent": {
+        "title": "Learn About Consent",
+        "description": "What consent means and why personal boundaries matter online."
+      },
+      "videos": {
+        "title": "Watch Educational Videos",
+        "description": "Short videos in Bangla and English on digital safety and rights."
+      },
+      "help": {
+        "title": "Get Emergency Support",
+        "description": "Verified helplines and official channels for cybercrime support."
+      }
+    },
+    "awarenessQuote": "Online harassment is real violence. Every woman deserves safety, dignity, and respect in digital spaces.",
+    "awarenessCta": "Learn how to stay safe"
+  },
+  "footer": {
+    "description": "Promoting women's digital rights, online safety, and legal awareness in Bangladesh.",
+    "platformTitle": "Platform",
+    "supportTitle": "Support",
+    "legalTitle": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "allRightsReserved": "All Rights Reserved.",
+    "developedBy": "Developed with ❤️ by",
+    "pcswSite": "PCSW Official Site",
+    "policeSite": "Bangladesh Police",
+    "unWomen": "UN Women"
+  },
+  "quickExit": {
+    "label": "Quick Exit"
   }
 }

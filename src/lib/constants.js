@@ -14,6 +14,7 @@ export const NAV_ITEMS = [
   { key: 'safety', href: '/safety' },
   { key: 'learn', href: '/learn' },
   { key: 'help', href: '/help' },
+  { key: 'search', href: '/search' },
 ];
 
 export const YOUTUBE_EMBED_BASE = 'https://www.youtube-nocookie.com/embed/';

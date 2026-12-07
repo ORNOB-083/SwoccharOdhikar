@@ -58,11 +58,13 @@ export const section25 = {
       },
     },
   ],
-  maxPenaltyNote:
-    '**Important:** These are maximum statutory penalties, not automatic sentences in every case. The applicable legal elements and facts must be established.',
+  maxPenaltyNote: {
+    en: '**Important:** These are maximum statutory penalties, not automatic sentences in every case. The applicable legal elements and facts must be established.',
+    bn: '**গুরুত্বপূর্ণ:** এগুলো সর্বোচ্চ আইনি শাস্তি, প্রতিটি মামলায় স্বয়ংক্রিয় সাজা নয়। প্রযোজ্য আইনি উপাদান ও তথ্য প্রমাণিত হতে হবে।',
+  },
   examplesIntro: {
     en: 'Examples of conduct covered by Section 25 (educational illustrations — not every online interaction automatically falls under this provision):',
-    bn: 'ধারা ২৫-এর অধীনেಿ-exampleĀćของ(it conduct-এর উদাহরণ (শিক্ষামূলক ব্যাখ্যা—প্রতিটি অনলাইন interaction automatically-  provision-এর অধীনে পড়ে না):',
+    bn: 'এই আইনের অধীনে আসা আচরণের উদাহরণ (শিক্ষামূলক ব্যাখ্যা):',
   },
   examples: [
     {
@@ -73,7 +75,7 @@ export const section25 = {
       },
       description: {
         en: 'Sharing intimate images without consent in circumstances covered by the law.',
-        bn: 'আইন যে পরিস্থিতিগুলোকে desktops-PC-এর মধ্যে গণ্য করে, সেখানে সম্মতি ছাড়া flushing ছবি শেয়ার করা।',
+        bn: 'সম্মতি ছাড়া গোপনীয় ছবি বা ভিডিও শেয়ার করা।',
       },
     },
     {
@@ -84,7 +86,7 @@ export const section25 = {
       },
       description: {
         en: 'Threatening to publish private or intimate material to force someone to do something.',
-        bn: 'কাউকে কিছু করাতে-private বা-intimate উপাদান প্রকাশের হুমকি দেওয়া।',
+        bn: 'কাউকে কিছু করাতে গোপনীয় বা অশ্লীল উপাদান প্রকাশের হুমকি দেওয়া।',
       },
     },
     {
@@ -95,7 +97,7 @@ export const section25 = {
       },
       description: {
         en: 'Specified harmful digital acts intended to sexually harass another person.',
-        bn: 'অন্য ব্যক্তিকে যৌন হয়রানি করার উদ্দেশ্যে-নির্দিষ্ট ক্ষতিকর ডিজিটাল কাজ।',
+        bn: 'অন্য ব্যক্তিকে যৌন হয়রানি করার উদ্দেশ্যে প্রণীত ক্ষতিকর ডিজিটাল কাজ।',
       },
     },
     {
@@ -106,7 +108,7 @@ export const section25 = {
       },
       description: {
         en: 'Relevant harmful or intimidating AI-generated or manipulated material.',
-        bn: 'প্রাসঙ্গিক ক্ষতিকর বা-ভীতিকর AI-জেনারেটেড বা-manipulated উপাদান।',
+        bn: 'ক্ষতিকর বা ভীতিকর এআই-জেনারেটেড ছবি বা ভিডিও।',
       },
     },
     {
@@ -128,13 +130,13 @@ export const section25 = {
       },
       description: {
         en: 'Threatening to expose confidential information or cause harm to obtain an unlawful benefit or force an action.',
-        bn: 'অবৈধ-real-world সুবিধা পাওয়ার বা-কাউকে কোনো কাজ করানোর জন্য গোপনীয় তথ্য প্রকাশ বা-ক্ষতি করার হুমকি।',
+        bn: 'অবৈধ সুবিধা পাওয়ার জন্য গোপনীয় তথ্য প্রকাশের হুমকি।',
       },
     },
   ],
   legalAccuracyNote: {
     en: 'Not every unpleasant online interaction automatically falls under Section 25. The specific statutory requirements must be assessed.',
-    bn: 'প্রতিটি অপ্রীতিকর অনলাইন interaction automatically-  ধারা ২৫-এর অধীনে পড়ে না। নির্দিষ্ট বিধিবদ্ধ প্রয়োজনীয়তা মূল্যায়ন করতে হবে।',
+    bn: 'প্রতিটি উদাহরণ এই আইনে নেই।',
   },
 };
 
@@ -144,7 +146,7 @@ export const constitutionalRights = [
     article: 'Article 27',
     title: {
       en: 'Equality Before Law',
-      bn: 'আইনের front-এ সমতা',
+      bn: 'আইনের সামনে সমতা',
     },
     text: {
       bn: 'সকল নাগরিক আইনের দৃষ্টিতে সমান এবং আইনের সমান আশ্রয় লাভের অধিকারী।',

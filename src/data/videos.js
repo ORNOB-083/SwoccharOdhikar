@@ -42,7 +42,7 @@ export const videos = [
     },
     note: {
       en: 'This is a third-party introductory video published in 2020. Do not rely on it for current phone numbers or legal provisions. Use the official Bangladesh Police website for current contact information.',
-      bn: 'এটি ২০২০ সালে প্রকাশিত একটি তৃতীয় পক্ষের পরিচিতিমূলক ভিডিও। সর্বশেষ ফোন নম্বর বা আইনি বিধান সম্পর্কে এই ভিডিওয়ে দেওয়া তথ্যের উপর নির্ভর করবেন না। বর্তমান যোগাযোগের তথ্যের জন্য বাংলাদেশ police ওয়েবসাইট দেখুন।',
+      bn: 'এটি ২০২০ সালে প্রকাশিত একটি তৃতীয় পক্ষের পরিচিতিমূলক ভিডিও। সর্বশেষ ফোন নম্বর বা আইনি বিধান সম্পর্কে এই ভিডিওয়ে দেওয়া তথ্যের উপর নির্ভর করবেন না। বর্তমান যোগাযোগের তথ্যের জন্য বাংলাদেশ পুলিশের ওয়েবসাইট দেখুন।',
     },
   },
   {
@@ -50,7 +50,7 @@ export const videos = [
     youtubeId: 'zeSBe5PlIMo',
     title: {
       en: 'Digital Spaces MUST BE SAFE for All Women and Girls',
-      bn: 'Digital Spaces MUST BE SAFE for All Women and Girls',
+      bn: 'নিরাপদ ডিজিটাল স্পেস সবার জন্য'
     },
     language: 'English',
     channel: 'UN Women Asia and the Pacific',
