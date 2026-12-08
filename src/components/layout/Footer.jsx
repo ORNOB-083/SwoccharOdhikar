@@ -30,7 +30,7 @@ export default async function Footer() {
             <div>
               <Image
               src="/logo.jpg"
-              alt={SITE_NAME}
+              alt=""
               width={220}
               height={220}
               className="rounded-xl"

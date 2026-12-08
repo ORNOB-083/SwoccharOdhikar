@@ -34,7 +34,11 @@ export default function LanguageSwitcher({ className }) {
               : 'text-muted-foreground hover:text-foreground'
           )}
         >
-          {loc === 'bn' ? 'বাংলা' : 'EN'}
+          {loc === 'bn' ? (
+            <span lang="bn">বাংলা</span>
+          ) : (
+            <span lang="en">EN</span>
+          )}
         </button>
       ))}
     </div>

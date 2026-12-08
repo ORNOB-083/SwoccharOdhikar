@@ -72,6 +72,12 @@ export default function Quiz({ data, locale }) {
       </div>
 
       <div className="mt-6 flex flex-wrap items-center gap-4">
+        {/* role="status" stays mounted so the result is announced */}
+        <p role="status" className={submitted ? 'text-lg font-bold' : 'sr-only'}>
+          {submitted
+            ? `${pick(data.score, locale)}: ${score} ${pick(data.outOf, locale)} ${questions.length}`
+            : ''}
+        </p>
         {!submitted ? (
           <button
             type="button"
@@ -83,9 +89,6 @@ export default function Quiz({ data, locale }) {
           </button>
         ) : (
           <>
-            <p aria-live="polite" className="text-lg font-bold">
-              {pick(data.score, locale)}: {score} {pick(data.outOf, locale)} {questions.length}
-            </p>
             <button
               type="button"
               onClick={() => {

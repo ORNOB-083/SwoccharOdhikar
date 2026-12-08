@@ -173,6 +173,20 @@ html[lang="bn"] body {
   }
 }
 
+/* Stretched card link: the heading link covers the whole card */
+.card {
+  position: relative;
+}
+.card-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.card:focus-within {
+  outline: 3px solid var(--ring);
+  outline-offset: 2px;
+}
+
 /* Respect user's hide-images choice for CSS background images too */
 .hide-images [style*='background-image'] {
   background-image: none !important;

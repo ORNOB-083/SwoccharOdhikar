@@ -43,7 +43,7 @@ export default function SearchBox({ items, locale, labels }) {
         />
       </div>
       {/* Announce result counts to screen readers */}
-      <p aria-live="polite" className="sr-only">
+      <p role="status" className="sr-only">
         {resultCount}
       </p>
 

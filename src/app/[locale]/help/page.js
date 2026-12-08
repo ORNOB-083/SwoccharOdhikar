@@ -54,10 +54,13 @@ export default async function HelpPage({ params }) {
               <p className="text-sm text-muted-foreground">{pick(labels.guideSub, locale)}</p>
             </div>
           </div>
-          <ol className="mt-6 space-y-4">
+          <ol role="list" className="mt-6 list-none space-y-4">
             {guideSteps.map((step, i) => (
               <li key={i} className="flex gap-4 rounded-xl border border-border bg-card p-5">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
+                <span
+                  aria-hidden="true"
+                  className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground"
+                >
                   {i + 1}
                 </span>
                 <p className="pt-1 text-muted-foreground">{pick(step, locale)}</p>
@@ -87,7 +90,7 @@ export default async function HelpPage({ params }) {
                       className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:scale-105"
                     >
                       <Phone className="h-4 w-4" aria-hidden="true" />
-                      {pick(labels.call, locale)}: {c.phoneDisplay}
+                      {pick(labels.call, locale)}: {pick(c.phoneDisplay, locale)}
                     </a>
                   )}
                   {c.email && (

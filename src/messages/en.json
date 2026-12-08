@@ -38,7 +38,7 @@
     "hideImagesDesc": "Images are hidden; text alternatives remain",
     "reduceMotion": "Reduce motion",
     "shortcuts": "Keyboard shortcuts",
-    "shortcutsDesc": "Ctrl+Alt+1–7 jumps to main pages",
+    "shortcutsDesc": "Ctrl+Alt+1–7 jumps to main pages. Some keyboards, browsers or screen readers may use the same keys; you can turn them off here.",
     "resetAll": "Reset all accessibility settings"
   },
   "notFound": {
@@ -84,7 +84,8 @@
     },
     "awarenessQuote": "Online harassment is real violence. Every woman deserves safety, dignity, and respect in digital spaces.",
     "awarenessCta": "Learn how to stay safe",
-    "heroImageAlt": "Illustration of a student working on a laptop"
+    "heroImageAlt": "Illustration of a student working on a laptop",
+    "exploreTitle": "Explore topics"
   },
   "footer": {
     "description": "Promoting women's digital rights, online safety, and legal awareness in Bangladesh.",

@@ -21,6 +21,14 @@ export default async function LearnPage({ params }) {
 
   const header = pageHeaders.learn;
   const newTab = pick({ en: '(opens in new tab)', bn: '(নতুন ট্যাবে খোলে)' }, locale);
+  const transcriptLabel = pick({ en: 'Transcript', bn: 'লিপ্যন্তর' }, locale);
+  const noTranscript = pick(
+    {
+      en: 'A full text transcript is not yet available for this video. If the uploader provided captions, you can turn them on in the YouTube player.',
+      bn: 'এই ভিডিওর জন্য এখনো পূর্ণাঙ্গ লিপ্যন্তর পাওয়া যায়নি। আপলোডার ক্যাপশন দিয়ে থাকলে YouTube প্লেয়ারে সেগুলো চালু করা যায়।',
+    },
+    locale,
+  );
 
   return (
     <>
@@ -93,6 +101,18 @@ export default async function LearnPage({ params }) {
                   {pick(video.note, locale)}
                 </p>
               )}
+              <details className="mt-4 rounded-lg border border-border bg-muted/40 p-4 text-sm">
+                <summary className="cursor-pointer font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">
+                  {transcriptLabel}: {pick(video.title, locale)}
+                </summary>
+                <div className="mt-3 text-muted-foreground">
+                  {video.transcript ? (
+                    <p className="whitespace-pre-line">{pick(video.transcript, locale)}</p>
+                  ) : (
+                    <p>{noTranscript}</p>
+                  )}
+                </div>
+              </details>
             </div>
           </article>
         ))}

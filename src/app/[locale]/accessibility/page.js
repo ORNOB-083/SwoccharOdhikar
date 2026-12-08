@@ -44,13 +44,13 @@ const content = {
   ],
   shortcutsTitle: { en: 'Keyboard Shortcuts', bn: 'কীবোর্ড শর্টকাট' },
   shortcutsNote: {
-    en: 'These shortcuts use Ctrl+Alt so they do not conflict with your browser or screen reader. You can turn them off in the accessibility menu.',
-    bn: 'এই শর্টকাটগুলো Ctrl+Alt ব্যবহার করে যাতে আপনার ব্রাউজার বা স্ক্রিন রিডারের সাথে সংঘর্ষ না হয়। অ্যাক্সেসিবিলিটি মেনু থেকে এগুলো বন্ধ করা যায়।',
+    en: 'These shortcuts use Ctrl+Alt. Some keyboards, browsers or screen readers may use the same keys. You can turn them off in the accessibility menu.',
+    bn: 'এই শর্টকাটগুলো Ctrl+Alt ব্যবহার করে। কিছু কীবোর্ড, ব্রাউজার বা স্ক্রিন রিডার একই কী ব্যবহার করতে পারে। অ্যাক্সেসিবিলিটি মেনু থেকে এগুলো বন্ধ করা যায়।',
   },
-  feedbackTitle: { en: 'Report a Problem', bn: 'সমস্যা জানান' },
+  feedbackTitle: { en: 'Get Help', bn: 'সাহায্য নিন' },
   feedback: {
-    en: 'Found a barrier? We want to fix it. Reach us through the verified support channels on our Help page.',
-    bn: 'কোনো বাধা পেয়েছেন? আমরা তা ঠিক করতে চাই। আমাদের সাহায্য পেজের যাচাইকৃত সহায়তা চ্যানেলের মাধ্যমে যোগাযোগ করুন।',
+    en: 'If you or someone you know needs help with online harassment or a cybercrime, please use the official support channels — they are verified and free. This website provides information only; for help, always go through the official services listed on the Help page.',
+    bn: 'আপনি বা আপনার পরিচিত কেউ যদি অনলাইন হয়রানি বা সাইবার অপরাধে সাহায্য চান, অনুগ্রহ করে অফিসিয়াল সহায়তা চ্যানেল ব্যবহার করুন — এগুলো যাচাইকৃত ও বিনামূল্যে। এই ওয়েবসাইট শুধু তথ্য দেয়; সাহায্যের জন্য সবসময় সাহায্য পেজে তালিকাভুক্ত অফিসিয়াল সেবাগুলো ব্যবহার করুন।',
   },
 };
 
@@ -149,12 +149,14 @@ export default async function AccessibilityPage({ params }) {
         <section className="rounded-xl border border-border bg-card p-6">
           <h2 className="text-lg font-bold">{pick(content.feedbackTitle, locale)}</h2>
           <p className="mt-3 text-sm text-muted-foreground">{pick(content.feedback, locale)}</p>
-          <Link
-            href="/help"
-            className="mt-4 inline-flex items-center rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-          >
-            {pick({ en: 'Get Help', bn: 'সাহায্য নিন' }, locale)}
-          </Link>
+          <div className="mt-4 flex flex-wrap gap-3">
+            <Link
+              href="/help"
+              className="inline-flex items-center rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+            >
+              {pick({ en: 'Official Helplines & Support', bn: 'অফিসিয়াল হেল্পলাইন ও সহায়তা' }, locale)}
+            </Link>
+          </div>
         </section>
       </div>
     </>

@@ -80,7 +80,7 @@ export default async function SearchPage({ params }) {
       href: '/help',
       title: { en: c.name, bn: c.name },
       description: c.description,
-      keywords: `${c.phoneDisplay} helpline ${c.name} emergency`,
+      keywords: `${c.phone} helpline ${c.name} emergency`,
     })),
   ];
 
