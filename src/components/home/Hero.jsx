@@ -41,7 +41,7 @@ export default async function Hero() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/hero.jpg"
-            alt="A student working on a laptop"
+            alt={t('heroImageAlt')}
             width={960}
             height={640}
             className="relative aspect-[3/2] w-full rounded-3xl object-cover shadow-2xl ring-1 ring-border"

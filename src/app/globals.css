@@ -16,6 +16,7 @@
   --accent-foreground: #ffffff;
   --secondary-accent: #c4b5fd;
   --success: #10b981;
+  --warning: #b45309;
   --danger: #ef4444;
   --border: #e2e8f0;
   --ring: #7657e8;
@@ -35,6 +36,7 @@
   --accent-foreground: #101828;
   --secondary-accent: #8b5cf6;
   --success: #34d399;
+  --warning: #fbbf24;
   --danger: #f87171;
   --border: #334155;
   --ring: #22d3ee;
@@ -54,6 +56,7 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-secondary-accent: var(--secondary-accent);
   --color-success: var(--success);
+  --color-warning: var(--warning);
   --color-danger: var(--danger);
   --color-border: var(--border);
   --color-ring: var(--ring);
@@ -65,6 +68,91 @@
 body {
   background: var(--background);
   color: var(--foreground);
+}
+
+/* Keep focused elements visible below the sticky header */
+html {
+  scroll-padding-top: 5rem;
+}
+
+/* Fallback focus indicator for elements without their own style */
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* ---- Accessibility modes (toggled by AccessibilityProvider) ---- */
+
+/* High contrast: force near-black on white regardless of theme */
+.high-contrast {
+  --background: #ffffff;
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --muted: #ffffff;
+  --muted-foreground: #000000;
+  --primary: #1d4ed8;
+  --primary-foreground: #ffffff;
+  --primary-hover: #1e40af;
+  --accent: #1d4ed8;
+  --accent-foreground: #ffffff;
+  --secondary-accent: #1d4ed8;
+  --success: #166534;
+  --warning: #92400e;
+  --danger: #b91c1c;
+  --border: #000000;
+  --ring: #000000;
+}
+.dark.high-contrast {
+  --background: #000000;
+  --foreground: #ffffff;
+  --card: #000000;
+  --card-foreground: #ffffff;
+  --muted: #000000;
+  --muted-foreground: #ffffff;
+  --primary: #93c5fd;
+  --primary-foreground: #000000;
+  --primary-hover: #bfdbfe;
+  --accent: #93c5fd;
+  --accent-foreground: #000000;
+  --secondary-accent: #93c5fd;
+  --success: #86efac;
+  --warning: #fcd34d;
+  --danger: #fca5a5;
+  --border: #ffffff;
+  --ring: #ffffff;
+}
+
+/* Highlight links so they stand out from body text */
+.highlight-links :is(a, [role='link']) {
+  background-color: #fde047;
+  color: #000000 !important;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  border-radius: 2px;
+}
+.dark.highlight-links :is(a, [role='link']) {
+  background-color: #a16207;
+  color: #ffffff !important;
+}
+
+/* Hide images visually; alt text remains available to assistive tech */
+.hide-images img {
+  opacity: 0 !important;
+}
+.hide-images figure:has(img) {
+  background: var(--muted);
+}
+
+/* User-selected reduce motion (in addition to prefers-reduced-motion) */
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
 }
 
 /* Bangla text renders via Hind Siliguri through the font stack fallback */
@@ -83,4 +171,9 @@ html[lang="bn"] body {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Respect user's hide-images choice for CSS background images too */
+.hide-images [style*='background-image'] {
+  background-image: none !important;
 }

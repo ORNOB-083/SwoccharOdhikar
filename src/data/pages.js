@@ -61,6 +61,16 @@ export const pageHeaders = {
       bn: 'স্বরচর অধিকার কীভাবে আপনার তথ্য পরিচালনা করে।',
     },
   },
+  accessibility: {
+    title: {
+      en: 'Accessibility Statement',
+      bn: 'অ্যাক্সেসিবিলিটি বিবৃতি',
+    },
+    description: {
+      en: 'Our commitment to making SwoccharOdhikar usable for everyone, including people with disabilities.',
+      bn: 'প্রতিটি মানুষের — প্রতিবন্ধী ব্যক্তি সহ — জন্য স্বরচর অধিকার ব্যবহারযোগ্য করে তোলার প্রতি আমাদের প্রতিশ্রুতি।',
+    },
+  },
 };
 
 export function pick(obj, locale) {

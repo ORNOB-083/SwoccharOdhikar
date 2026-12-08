@@ -20,6 +20,7 @@ export default async function LearnPage({ params }) {
   setRequestLocale(locale);
 
   const header = pageHeaders.learn;
+  const newTab = pick({ en: '(opens in new tab)', bn: '(নতুন ট্যাবে খোলে)' }, locale);
 
   return (
     <>
@@ -57,6 +58,7 @@ export default async function LearnPage({ params }) {
                       { en: 'Watch on YouTube — embedding disabled', bn: 'YouTube-এ দেখুন — এম্বেড বন্ধ আছে' },
                       locale,
                     )}
+                    <span className="sr-only"> {newTab}</span>
                   </span>
                 </a>
               ) : (

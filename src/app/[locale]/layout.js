@@ -4,6 +4,7 @@ import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import ThemeProvider from '@/components/ThemeProvider';
+import AccessibilityProvider from '@/components/a11y/AccessibilityProvider';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import '../globals.css';
@@ -51,6 +52,7 @@ export default async function LocaleLayout({ children, params }) {
       <body className="flex min-h-full flex-col bg-background font-sans text-foreground">
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider>
+            <AccessibilityProvider>
             <a
               href="#main-content"
               className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-primary-foreground"
@@ -62,6 +64,7 @@ export default async function LocaleLayout({ children, params }) {
               {children}
             </main>
             <Footer />
+            </AccessibilityProvider>
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

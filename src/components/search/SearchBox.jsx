@@ -19,19 +19,33 @@ export default function SearchBox({ items, locale, labels }) {
     });
   }, [query, items, locale]);
 
+  const resultCount =
+    query.trim().length >= 2
+      ? results.length === 0
+        ? labels.noResults
+        : `${results.length} ${labels.resultCount}`
+      : '';
+
   return (
-    <div>
+    <div role="search">
+      <label htmlFor="site-search" className="mb-2 block text-sm font-medium">
+        {labels.label}
+      </label>
       <div className="relative">
         <Search className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
         <input
+          id="site-search"
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={labels.placeholder}
-          aria-label={labels.placeholder}
           className="h-13 w-full rounded-full border border-border bg-card pl-12 pr-4 text-base shadow-sm transition-all duration-300 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30"
         />
       </div>
+      {/* Announce result counts to screen readers */}
+      <p aria-live="polite" className="sr-only">
+        {resultCount}
+      </p>
 
       {query.trim().length >= 2 && (
         <div className="mt-6">

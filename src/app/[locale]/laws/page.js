@@ -26,6 +26,7 @@ export default async function LawsPage({ params }) {
   setRequestLocale(locale);
 
   const header = pageHeaders.laws;
+  const newTab = pick({ en: '(opens in new tab)', bn: '(নতুন ট্যাবে খোলে)' }, locale);
 
   return (
     <>
@@ -47,12 +48,15 @@ export default async function LawsPage({ params }) {
             <div className="mt-4 flex flex-wrap gap-4 text-sm">
               <a href={currentLaw.officialSource} target="_blank" rel="noopener noreferrer" className="text-primary underline-offset-4 hover:underline">
                 {pick({ en: 'Official Act Text', bn: 'অফিসিয়াল আইনের টেক্সট' }, locale)}
+                <span className="sr-only"> {newTab}</span>
               </a>
               <a href={currentLaw.gazetteSource} target="_blank" rel="noopener noreferrer" className="text-primary underline-offset-4 hover:underline">
                 {pick({ en: 'Gazette / Extraordinary', bn: 'গেজেট / এক্সট্রাঅর্ডিনারি' }, locale)}
+                <span className="sr-only"> {newTab}</span>
               </a>
               <a href={currentLaw.amendmentSource} target="_blank" rel="noopener noreferrer" className="text-primary underline-offset-4 hover:underline">
                 {pick({ en: 'Amendment Info', bn: 'সংশোধনের তথ্য' }, locale)}
+                <span className="sr-only"> {newTab}</span>
               </a>
             </div>
           </div>
@@ -116,6 +120,7 @@ export default async function LawsPage({ params }) {
                 <p className="mt-2 text-sm text-muted-foreground">{pick(r.text, locale)}</p>
                 <a href={r.sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-sm text-primary underline-offset-4 hover:underline">
                   {pick({ en: 'Source', bn: 'উৎস' }, locale)}
+                  <span className="sr-only"> {newTab}</span>
                 </a>
               </div>
             ))}

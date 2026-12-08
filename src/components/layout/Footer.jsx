@@ -47,6 +47,7 @@ export default async function Footer() {
                   className="font-bold text-foreground underline-offset-2 transition-colors hover:text-primary hover:underline"
                 >
                   Disabled Child Foundation
+                  <span className="sr-only"> {t('opensInNewTab')}</span>
                 </a>
               </p>
             </div>
@@ -77,6 +78,14 @@ export default async function Footer() {
                 {t('privacyPolicy')}
               </Link>
             </li>
+            <li>
+              <Link
+                href="/accessibility"
+                className="text-sm text-foreground/80 transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              >
+                {t('accessibility')}
+              </Link>
+            </li>
           </ul>
         </nav>
 
@@ -94,6 +103,7 @@ export default async function Footer() {
                   className="text-sm text-foreground/80 transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                 >
                   {t(link.key)}
+                  <span className="sr-only"> {t('opensInNewTab')}</span>
                 </a>
               </li>
             ))}
@@ -116,6 +126,7 @@ export default async function Footer() {
               className={cn(buttonVariants({ variant: 'ghost', size: 'sm' }), 'px-2')}
             >
               {DEVELOPER.name}
+              <span className="sr-only"> {t('opensInNewTab')}</span>
             </a>
           </p>
         </div>

@@ -83,7 +83,7 @@ export default function Quiz({ data, locale }) {
           </button>
         ) : (
           <>
-            <p className="text-lg font-bold">
+            <p aria-live="polite" className="text-lg font-bold">
               {pick(data.score, locale)}: {score} {pick(data.outOf, locale)} {questions.length}
             </p>
             <button

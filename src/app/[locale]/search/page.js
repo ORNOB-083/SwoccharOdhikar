@@ -36,6 +36,7 @@ export default async function SearchPage({ params }) {
     '/learn': pageHeaders.learn,
     '/help': pageHeaders.help,
     '/privacy': pageHeaders.privacy,
+    '/accessibility': pageHeaders.accessibility,
   };
 
   const items = [
@@ -100,8 +101,16 @@ export default async function SearchPage({ params }) {
           items={items}
           locale={locale}
           labels={{
+            label: pick(
+              { en: 'Search the site', bn: 'সাইটে খুঁজুন' },
+              locale,
+            ),
             placeholder: pick(
               { en: 'Search laws, videos, safety tips, helplines…', bn: 'আইন, ভিডিও, নিরাপত্তা টিপস, হেল্পলাইন খুঁজুন…' },
+              locale,
+            ),
+            resultCount: pick(
+              { en: 'results', bn: 'টি ফলাফল' },
               locale,
             ),
             noResults: pick(

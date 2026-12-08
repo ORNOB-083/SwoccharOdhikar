@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
 import { NAV_ITEMS } from '@/lib/constants';
@@ -8,20 +8,35 @@ import { cn } from '@/lib/utils';
 import { Menu, X } from 'lucide-react';
 import LanguageSwitcher from './LanguageSwitcher';
 import ThemeToggle from './ThemeToggle';
+import AccessibilityMenu from '@/components/a11y/AccessibilityMenu';
 
 export default function Navbar() {
   const t = useTranslations('nav');
   const tCommon = useTranslations('common');
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const menuButtonRef = useRef(null);
 
   const isActive = (href) =>
     href === '/' ? pathname === '/' : pathname.startsWith(href);
 
+  // Close the mobile menu with Escape and return focus to its button
+  useEffect(() => {
+    if (!open) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [open]);
+
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur">
       <nav
-        aria-label="Main navigation"
+        aria-label={t('mainNavLabel')}
         className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8"
       >
         <Link
@@ -56,7 +71,9 @@ export default function Navbar() {
         <div className="flex items-center gap-1 sm:gap-2">
           <LanguageSwitcher />
           <ThemeToggle />
+          <AccessibilityMenu />
           <button
+            ref={menuButtonRef}
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}

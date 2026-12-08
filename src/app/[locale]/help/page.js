@@ -19,6 +19,7 @@ const labels = {
   email: { en: 'Email', bn: 'ইমেইল' },
   facebook: { en: 'Facebook', bn: 'ফেসবুক' },
   website: { en: 'Official Website', bn: 'অফিসিয়াল ওয়েবসাইট' },
+  newTab: { en: '(opens in new tab)', bn: '(নতুন ট্যাবে খোলে)' },
   guideTitle: { en: 'What Should I Do?', bn: 'আমার এখন কী করা উচিত?' },
   guideSub: {
     en: 'If you or someone you know is facing online harassment, follow these steps:',
@@ -107,6 +108,7 @@ export default async function HelpPage({ params }) {
                     >
                       <ExternalLink className="h-4 w-4" aria-hidden="true" />
                       {pick(labels.facebook, locale)}
+                      <span className="sr-only"> {pick(labels.newTab, locale)}</span>
                     </a>
                   )}
                   {c.officialUrl && (
@@ -118,6 +120,7 @@ export default async function HelpPage({ params }) {
                     >
                       <Globe className="h-4 w-4" aria-hidden="true" />
                       {pick(labels.website, locale)}
+                      <span className="sr-only"> {pick(labels.newTab, locale)}</span>
                     </a>
                   )}
                 </div>

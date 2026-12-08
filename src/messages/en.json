@@ -19,7 +19,27 @@
     "themeLabel": "Toggle theme",
     "switchToDark": "Switch to dark mode",
     "switchToLight": "Switch to light mode",
-    "search": "Search"
+    "search": "Search",
+    "mainNavLabel": "Main navigation"
+  },
+  "a11y": {
+    "menuLabel": "Accessibility options",
+    "panelTitle": "Accessibility",
+    "close": "Close accessibility options",
+    "fontSize": "Font size",
+    "decreaseFont": "Decrease font size",
+    "increaseFont": "Increase font size",
+    "resetFont": "Reset",
+    "displayModes": "Display and motion",
+    "highContrast": "High contrast",
+    "highContrastDesc": "Stronger colors for easier reading",
+    "highlightLinks": "Highlight links",
+    "hideImages": "Hide images",
+    "hideImagesDesc": "Images are hidden; text alternatives remain",
+    "reduceMotion": "Reduce motion",
+    "shortcuts": "Keyboard shortcuts",
+    "shortcutsDesc": "Ctrl+Alt+1–7 jumps to main pages",
+    "resetAll": "Reset all accessibility settings"
   },
   "notFound": {
     "title": "Page not found",
@@ -63,7 +83,8 @@
       }
     },
     "awarenessQuote": "Online harassment is real violence. Every woman deserves safety, dignity, and respect in digital spaces.",
-    "awarenessCta": "Learn how to stay safe"
+    "awarenessCta": "Learn how to stay safe",
+    "heroImageAlt": "Illustration of a student working on a laptop"
   },
   "footer": {
     "description": "Promoting women's digital rights, online safety, and legal awareness in Bangladesh.",
@@ -75,6 +96,8 @@
     "developedBy": "Developed by",
     "pcswSite": "PCSW Official Site",
     "policeSite": "Bangladesh Police",
-    "unWomen": "UN Women"
+    "unWomen": "UN Women",
+    "accessibility": "Accessibility",
+    "opensInNewTab": "(opens in new tab)"
   }
 }

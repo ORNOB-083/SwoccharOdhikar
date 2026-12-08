@@ -1,4 +1,5 @@
 import './globals.css';
+import Link from 'next/link';
 import { Inter, Hind_Siliguri } from 'next/font/google';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
@@ -31,18 +32,18 @@ export default function GlobalNotFound() {
             আপনি যে পেজটি খুঁজছেন সেটি নেই বা সরানো হয়েছে হতে পারে।
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <a
+            <Link
               href="/en"
               className="inline-flex items-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:scale-105"
             >
               English Home
-            </a>
-            <a
+            </Link>
+            <Link
               href="/bn"
               className="inline-flex items-center rounded-full border-2 border-primary px-6 py-3 text-sm font-semibold text-primary transition-all duration-300 hover:scale-105 hover:bg-primary/10"
             >
               বাংলা হোম
-            </a>
+            </Link>
           </div>
         </main>
       </body>
