@@ -54,7 +54,7 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-1 sm:gap-2">
-          <LanguageSwitcher className="hidden sm:inline-flex" />
+          <LanguageSwitcher />
           <ThemeToggle />
           <button
             type="button"
@@ -95,9 +95,6 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <div className="border-t border-border px-4 py-3">
-            <LanguageSwitcher className="w-full justify-center" />
-          </div>
         </div>
       )}
     </header>
