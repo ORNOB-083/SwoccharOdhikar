@@ -3,7 +3,7 @@ import { io } from 'next/cache';
 import { getTranslations } from 'next-intl/server';
 import Image from 'next/image';
 import { Link } from '@/i18n/navigation';
-import { FOUNDATION_NAME_PLACEHOLDER, DEVELOPER, NAV_ITEMS, SITE_NAME } from '@/lib/constants';
+import { DEVELOPER, NAV_ITEMS, SITE_NAME } from '@/lib/constants';
 import { buttonVariants } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 
@@ -26,20 +26,32 @@ export default async function Footer() {
     <footer className="border-t border-border bg-card">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-3 lg:px-8">
         <div>
-          <div className="flex items-center gap-3">
-            <Image
+          <div className="flex flex-col items-start gap-3">
+            <div>
+              <Image
               src="/logo.jpg"
               alt={SITE_NAME}
-              width={44}
-              height={44}
+              width={220}
+              height={220}
               className="rounded-xl"
             />
+            </div>
             <div>
               <p className="font-bold">{SITE_NAME}</p>
-              <p className="text-xs text-muted-foreground">{FOUNDATION_NAME_PLACEHOLDER}</p>
+              <p className="text-xs text-muted-foreground">
+                For{' '}
+                <a
+                  href="https://dcf.org.bd/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold text-foreground underline-offset-2 transition-colors hover:text-primary hover:underline"
+                >
+                  Disabled Child Foundation
+                </a>
+              </p>
             </div>
           </div>
-          <p className="mt-4 max-w-xs text-sm text-muted-foreground">{t('description')}</p>
+          <p className="mt-12 max-w-xs text-sm text-muted-foreground">{t('description')}</p>
         </div>
 
         <nav aria-label="Footer platform">

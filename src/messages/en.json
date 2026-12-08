@@ -72,12 +72,9 @@
     "legalTitle": "Legal",
     "privacyPolicy": "Privacy Policy",
     "allRightsReserved": "All Rights Reserved.",
-    "developedBy": "Developed with ❤️ by",
+    "developedBy": "Developed by",
     "pcswSite": "PCSW Official Site",
     "policeSite": "Bangladesh Police",
     "unWomen": "UN Women"
-  },
-  "quickExit": {
-    "label": "Quick Exit"
   }
 }

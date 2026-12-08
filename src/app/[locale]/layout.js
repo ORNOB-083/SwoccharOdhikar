@@ -6,7 +6,6 @@ import { routing } from '@/i18n/routing';
 import ThemeProvider from '@/components/ThemeProvider';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
-import QuickExit from '@/components/QuickExit';
 import '../globals.css';
 
 const inter = Inter({
@@ -63,9 +62,6 @@ export default async function LocaleLayout({ children, params }) {
               {children}
             </main>
             <Footer />
-            <div className="fixed bottom-4 right-4 z-50">
-              <QuickExit />
-            </div>
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

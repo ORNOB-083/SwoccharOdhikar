@@ -1,6 +1,6 @@
 export const SITE_NAME = 'SwoccharOdhikar';
 
-export const FOUNDATION_NAME_PLACEHOLDER = '[FOUNDATION_NAME]';
+export const FOUNDATION_NAME_PLACEHOLDER = 'On Behalf of Disable Child Foundation';
 
 export const DEVELOPER = {
   name: 'Shalehin Ahmed Ornob',
