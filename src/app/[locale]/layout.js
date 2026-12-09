@@ -51,7 +51,7 @@ export default async function LocaleLayout({ children, params }) {
     >
       <body className="flex min-h-full flex-col bg-background font-sans text-foreground">
         <NextIntlClientProvider messages={messages}>
-          <ThemeProvider>
+          <ThemeProvider key={locale}>
             <AccessibilityProvider>
             <a
               href="#main-content"

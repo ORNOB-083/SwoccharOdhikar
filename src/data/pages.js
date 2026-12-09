@@ -74,5 +74,7 @@ export const pageHeaders = {
 };
 
 export function pick(obj, locale) {
-  return obj?.[locale] ?? obj?.en ?? '';
+  if (obj == null) return '';
+  if (typeof obj === 'string') return obj;
+  return obj[locale] ?? obj.en ?? '';
 }
