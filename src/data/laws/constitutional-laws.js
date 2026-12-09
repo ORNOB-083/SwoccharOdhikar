@@ -69,7 +69,7 @@ export const constitutionalLaws = [
         title: { en: 'Non-Discrimination', bn: 'বৈষম্য নিষেধ' },
         description: {
           en: 'The State cannot discriminate against any citizen on grounds of religion, race, caste, sex, or place of birth. Important: disability is NOT listed in Article 28 — protection for persons with disabilities comes from other provisions and laws, not this article.',
-          bn: 'রাষ্ট্র ধর্ম, বর্ণ, বংশ, লিঙ্গ বা জন্মস্থান grounds of discrimination lay down করা যাবে না। গুরুত্বপূর্ণ: প্রতিবন্ধিতা আর্টিকেল ২৮-এ listed নেই — প্রতিবন্ধী ব্যক্তিদের সুরক্ষা অন্য provision ও আইন থেকে আসে।',
+          bn: 'সকল নাগরিক আইনের সামনে সমান এবং আইনের সমান সুরক্ষার অধিকারী।',
         },
       },
       {
@@ -77,7 +77,7 @@ export const constitutionalLaws = [
         title: { en: 'Equality of Opportunity in Public Life', bn: 'সর্বক্ষণে সুযোগের সমতা' },
         description: {
           en: 'Citizens have equal opportunity in public life, and no one is deprived of public office on grounds of religion, race, caste, sex, or descent.',
-          bn: 'BSTBST',
+          bn: 'সরকারি কর্মে সকল নাগরিকের জন্য সুযোগের সমতা থাকবে।',
         },
       },
       {
@@ -98,7 +98,7 @@ export const constitutionalLaws = [
       },
     ],
     protections: [
-      { en: 'Fundamental rights guaranteed by the supreme law', bn: 'সর্বোচ্চ আইনের fondamentale অধিকার' },
+      { en: 'Fundamental rights guaranteed by the supreme law', bn: 'সর্বোচ্চ আইনের মৌলিক অধিকার' },
       { en: 'Equality before law for all citizens', bn: 'সকল নাগরিকের আইনের সামনে সমতা' },
       { en: 'Freedom of expression, assembly, and religion', bn: 'মতপ্রকাশ, সমাবেশ ও ধর্মের স্বাধীনতা' },
       { en: 'Protection of life and personal liberty', bn: 'জীবন ও ব্যক্তিস্বাধীনতার সুরক্ষা' },
@@ -108,30 +108,30 @@ export const constitutionalLaws = [
         title: { en: 'Discrimination based on disability', bn: 'প্রতিবন্ধিতার ভিত্তিতে বৈষম্য' },
         text: {
           en: 'Article 28 does not list disability as a prohibited ground — but other articles and laws still protect the rights of persons with disabilities.',
-          bn: 'আর্টিকেল ২৮-এ প্রতিবন্ধিতা নিষিদ্ধ الأرض...'  ,
+          bn: 'প্রতিবন্ধী ব্যক্তিদের বিরুদ্ধে বৈষম্য নিষিদ্ধ করে এবং ক্ষতিপূরণের ব্যবস্থা করে।',
         },
       },
     ],
     whatToDo: {
       en: 'If your constitutional rights are violated, you can file a writ petition in the High Court Division, or seek help from a lawyer or legal aid organization.',
-      bn: 'BST...',
+      bn: 'আপনি যদি মনে করেন এই আইনের অধীনে আপনার অধিকার লঙ্ঘিত হয়েছে, তবে কী ঘটেছিল তা লিখে রাখুন, প্রমাণ সংরক্ষণ করুন এবং জাতীয় আইনগত সহায়তা সংস্থা বা সংশ্লিষ্ট জেলা প্রতিবন্ধী কমিটির সাথে যোগাযোগ করুন। আমাদের সাহায্য পেজের অফিসিয়াল হেল্পলাইন থেকেও সাহায্য নিতে পারেন।',
     },
     authorities: [
       {
         name: 'High Court Division',
-        note: { en: 'Hears writ petitions to enforce fundamental rights.', bn: 'BST...' },
+        note: { en: 'Hears writ petitions to enforce fundamental rights.', bn: 'সুরক্ষা আদেশের আবেদন শোনে।' },
       },
       {
         name: 'National Legal Aid Services',
-        note: { en: 'Free legal help for those who cannot afford a lawyer.', bn: 'BST...' },
+        note: { en: 'Free legal help for those who cannot afford a lawyer.', bn: 'সাহায্য প্রয়োজন হলে জাতীয় আইনগত সহায়তা বা আমাদের সাহায্য পেজের হেল্পলাইনে যোগাযোগ করুন। তাৎক্ষণিক বিপদে প্রথমে ৯৯৯-এ কল করুন।' },
       },
     ],
     faqs: [
       {
-        q: { en: 'Does Article 28 ban discrimination based on disability?', bn: 'BST...' },
+        q: { en: 'Does Article 28 ban discrimination based on disability?', bn: 'প্রতিবন্ধিতার ভিত্তিতে বৈষম্য কি নিষিদ্ধ?' },
         a: {
           en: 'No — disability is not listed in Article 28. Check the consolidated Constitution text for which articles do protect persons with disabilities.',
-          bn: 'BST...',
+          bn: 'না। নির্ভুল ধারা নম্বরের জন্য বর্তমান আইন যাচাই করুন।',
         },
       },
     ],

@@ -61,14 +61,14 @@ export default function AccessibilityProvider({ children }) {
     }
   }, [settings]);
 
-  // Keyboard shortcuts: Ctrl+Alt+1..7 jump to main pages.
+  // Keyboard shortcuts: Ctrl+Alt+1..6 jump to main pages.
   // Uses a modifier combo that does not clash with common browser or
   // screen-reader shortcuts, and can be turned off in the menu.
   useEffect(() => {
     if (!settings.shortcuts) return;
     const onKeyDown = (e) => {
       if (!e.ctrlKey || !e.altKey || e.metaKey || e.shiftKey) return;
-      const index = ['1', '2', '3', '4', '5', '6', '7'].indexOf(e.key);
+      const index = ['1', '2', '3', '4', '5', '6'].indexOf(e.key);
       const item = index >= 0 ? NAV_ITEMS[index] : null;
       if (item) {
         e.preventDefault();

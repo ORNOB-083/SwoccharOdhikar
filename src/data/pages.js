@@ -3,12 +3,12 @@
 export const pageHeaders = {
   laws: {
     title: {
-      en: 'Cyber Laws & Your Rights',
-      bn: 'সাইবার আইন ও আপনার অধিকার',
+      en: 'Laws & Rights',
+      bn: 'আইন ও অধিকার',
     },
     description: {
-      en: 'Understand Bangladesh\'s cyber laws — especially Section 25 of the Cyber Security Act, 2026 — and the constitutional rights that protect you online.',
-      bn: 'সাইবার সুরক্ষা আইন, ২০২৬-এর ধারা ২৫সহ বাংলাদেশের সাইবার আইন এবং অনলাইনে আপনাকে রক্ষা করে এমন সংবিধানগত অধিকার সম্পর্কে জানুন।',
+      en: 'Learn about the laws that protect you in Bangladesh — disability rights, women\'s rights, children\'s rights, cyber security, and more — in Bangla and English.',
+      bn: 'বাংলাদেশের আইন ও অধিকার সম্পর্কে সহজে জানুন — বাংলা ও ইংরেজিতে।',
     },
   },
   safety: {

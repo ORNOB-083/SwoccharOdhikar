@@ -409,7 +409,7 @@ export const womensRightsLaws = [
       { en: 'Specialised family courts', bn: 'বিশেষায়িত পারিবারিক আদালত' },
       {
         en: 'Legal procedures for marriage, divorce, and maintenance', bn: 'বিবাহ, বিবাহবিচ্ছেদ ও ভরণপোষণের আইনি প্রক্রিয়া' },
-      { en: 'Dower and restitution of conjugal rights', bn: 'মোহর ও restarting'.replace('restarting',' restarting') },
+      { en: 'Dower and restitution of conjugal rights', bn: 'মোহর ও বিবাহ-সম্পর্কিত অধিকার পুনঃপ্রাপ্তি' },
       { en: 'Maintenance and custody protections', bn: 'ভরণপোষণ ও হেফাজতের সুরক্ষা' },
     ],
     examples: [
